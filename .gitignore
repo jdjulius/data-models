@@ -1,3 +1,14 @@
+# Datasets de Kaggle (no versionar datos)
+data/*
+!data/.gitkeep
+
+# Modelos entrenados
+*.pkl
+*.joblib
+*.h5
+*.pt
+*.pth
+
 # Byte-compiled / optimized / DLL files
 __pycache__/
 *.py[codz]
